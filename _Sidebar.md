@@ -10,5 +10,5 @@ Solución Propuesta
 
 * [Historias de arquitectura](https://github.com/mgdarwin/Grupo11_Arq_Agi_Software/wiki/Historias-de-Arquitectura)
 * [Modelo de contexto](https://github.com/mgdarwin/Grupo13_Arq_Agi_Software/wiki/Modelo-de-Contexto)
-
+* [Modelo de dominio](https://github.com/mgdarwin/Grupo13_Arq_Agi_Software/wiki/Modelo-de-Dominio)
 
