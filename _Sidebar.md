@@ -6,5 +6,9 @@ Descripción del proyecto - Clinica ABC
 * [Problemas Actuales](https://github.com/mgdarwin/Grupo11_Arq_Agi_Software/wiki/Problemas-Identificados-Actualmente)
 * [Situación Objetivo](https://github.com/mgdarwin/Grupo11_Arq_Agi_Software/wiki/Situación-Objetivo)
 ***
-Enunciado
+Solución Propuesta
+
+* [Historias de arquitectura]()
+
+
 
