@@ -1,4 +1,4 @@
-## Clinica ABC - Descripción
+# Clinica ABC - Descripción
 
 ABC es una clínica privada dedicada a la consulta externa, cirugías y servicio de emergencias.
 ABC cuenta igualmente con servicios de laboratorio clínico y servicio de imágenes diagnósticas (rayos x, ecografía, tomografía, etc)
