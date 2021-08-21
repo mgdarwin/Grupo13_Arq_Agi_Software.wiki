@@ -1,4 +1,4 @@
-## Equipo de trabajo 11 - Arquitecturas ágiles de software
+## Equipo de trabajo 13 - Arquitecturas ágiles de software
 
 |Integrantes|Correo electrónico|
 |--|--|
