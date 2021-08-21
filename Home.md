@@ -11,4 +11,4 @@
 
 |Profesor:| Dr. Dario Correal|
 |--|--|
-|Tutor:| |
+|Tutor:|Ing. Juan Sebastian Navarro|
