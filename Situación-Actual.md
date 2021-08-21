@@ -1,4 +1,4 @@
-## Situación Actual
+# Situación Actual
 
 Actualmente los ingresos de ABC están estratificados de la siguiente manera.
 
