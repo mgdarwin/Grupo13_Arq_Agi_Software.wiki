@@ -8,7 +8,7 @@ Descripción del proyecto - Clinica ABC
 ***
 Solución Propuesta
 
-* [Historias de arquitectura]()
+* [Historias de arquitectura](https://github.com/mgdarwin/Grupo11_Arq_Agi_Software/wiki/Historias-de-Arquitectura)
 
 
 
